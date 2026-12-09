@@ -13,6 +13,7 @@ https://github.com/tmakersas/skills/releases/download/latest/<skill-name>.zip
 | Skill | Article topic | Download |
 |---|---|---|
 | [ai-traffic-13-automations](skills/ai-traffic-13-automations) | 13 automations to get your product recommended by AI | [zip](https://github.com/tmakersas/skills/releases/download/latest/ai-traffic-13-automations.zip) |
+| [ai-visibility-audit](skills/ai-visibility-audit) | Audit what ChatGPT, Perplexity, Gemini and Claude say about your brand | [zip](https://github.com/tmakersas/skills/releases/download/latest/ai-visibility-audit.zip) |
 
 Each skill folder has its own README with install steps.
 
